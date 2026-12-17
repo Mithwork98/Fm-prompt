@@ -1,13 +1,4 @@
 {
-  "extraKnownMarketplaces": {
-    "neos-home-assistant-dashboard-kit": {
-      "source": {
-        "source": "github",
-        "repo": "distinctperspective/neos-home-assistant-dashboard-kit"
-      }
-    }
-  },
-  "enabledPlugins": {
-    "neos-home-assistant-dashboard@neos-home-assistant-dashboard-kit": true
-  }
+  "enabledPlugins": {},
+  "extraKnownMarketplaces": {}
 }
