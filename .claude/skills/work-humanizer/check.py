@@ -51,6 +51,8 @@ def check(text):
 
     flag("em/en dashes", text.count("—") + len(re.findall(r" – | -- ", text)))
     flag("semicolons", text.count(";"))
+    if ";" in text:
+        out.append("semicolons are never allowed: rewrite every one")
     flag("AI words", [w for w in AI_WORDS if re.search(r"\b" + re.escape(w), low)])
     flag("AI phrases", [p for p in AI_PHRASES if p in low])
     flag("marketing words", [w for w in MARKETING if w in low])

@@ -121,6 +121,7 @@ People state facts flatly and hedge their opinions. AI text does the reverse, or
 ### F. Punctuation and formatting
 
 - **Em dashes and spaced en dashes:** remove them, unless the writer's own writing uses them. Pick the substitute by context: colon for label-then-description, period for two complete thoughts, parentheses for a real aside, comma for a light pause. **Not a semicolon:** AI edits reroute dashes into semicolons (we measured 2.9 per 1,000 words in AI-edited posts against 0.3-0.4 in the same writer's own prose). And not a colon reveal (section A).
+- **Semicolons: never.** Do not use a semicolon anywhere in the text you return, whatever the genre and even if the draft or the writer's sample uses them. Split into two sentences, or join with a comma and "and", "but" or "so". In a list whose items contain commas, use bullets or rewrite the items. Leave a semicolon alone only inside a quotation, code, a URL or a reference the writer must not change.
 - **Bold-label paragraph starts** ("**Speed.** The new engine..."), bold sprinkled on phrases, emoji bullets, Title Case Headings: remove.
 - **Labels that say nothing.** If every item carries the same label ("Mitigation:", "Benefit:", "Impact:") or the label just repeats its sentence, drop the labels and write the items as sentences. Keep lists and headings where the reader will scan or come back: release notes, specs, steps, options to compare, a reference page.
 - **Exclamation marks:** at most one, and only where a person would actually exclaim. Never to fake enthusiasm.
@@ -164,7 +165,7 @@ Do not bolt on personality. "Honestly,", "Quick heads-up", "Not bad.", "On a hap
 ## Final checks (every time)
 
 1. **Fact audit.** Recomposing is where facts slip, so check sentence by sentence against the original draft (when you wrote from the writer's notes, against their notes; see that section). Every number, name, date, price, quote, condition, commitment, benefit, and caveat is present, with the same value and the same certainty, and the speaker is unchanged. Watch the strength words: "can help" must not become "will", "might" must not become "would", "little" must not become "no", a proposal must not become a promise, and nothing gains "only", "every", "always", or "guaranteed". Do not make explicit what the draft left implied. Then the other direction: the rewrite adds no fact, example, anecdote, reason, benefit, opinion, or detail the writer did not give. Warmth and voice are allowed; new content is not.
-2. **Mechanical sweep.** Search the final text for em dashes (U+2014), en dashes (U+2013), semicolons, and the lists in `tells.md`. Eyes miss them. If you can run code: `python check.py <file>`.
+2. **Mechanical sweep.** Search the final text for em dashes (U+2014), en dashes (U+2013), semicolons (the count must be zero), and the lists in `tells.md`. Eyes miss them. If you can run code: `python check.py <file>`.
 3. **Crafted lines:** one or none.
 4. **Rhythm:** the band and the openers.
 5. **Read it aloud as the writer.** Anything they would not say gets plainer.
